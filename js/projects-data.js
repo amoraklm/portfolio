@@ -728,7 +728,7 @@ const PROJECTS = [
     "A high-impact YouTube thumbnail concept built around the MrBeast visual formula.",
   description:
     "An independent YouTube thumbnail concept inspired by the high-impact visual language of MrBeast. Developed around expressive character presentation, cinematic scene reconstruction, strong visual hierarchy, exaggerated visual storytelling, and vibrant color contrast. The composition follows the MrBeast thumbnail formula, prioritizing instant readability, emotional impact, and strong visual engagement at small screen sizes.",
-  cover: "images/026.webp",
+  cover: "images/025.webp",
   tools: [
     "Adobe Photoshop",
     "AI-assisted"
