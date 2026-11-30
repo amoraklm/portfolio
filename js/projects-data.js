@@ -125,38 +125,6 @@ const PROJECTS = [
     },
 
     /* =====================================================
-       04 — NEXA
-       ===================================================== */
-
-    {
-        id: "nexa",
-        title: "NEXA",
-        category: "digital",
-        categoryLabel: "تبلیغات محصول دیجیتال",
-        type: "concept",
-        typeLabel: "پروژه مفهومی",
-        year: "2026",
-        featured: true,
-
-        shortDescription:
-            "کانسپت معرفی محصول مالی دیجیتال با تمرکز بر وضوح پیام، سادگی و اعتماد بصری.",
-
-        description:
-            "NEXA یک کانسپت بصری برای معرفی محصولی در حوزه فناوری مالی (Fintech) است. جهت‌گیری طراحی بر ساده‌سازی پیام، سازمان‌دهی اطلاعات و ایجاد ارتباطی روشن میان فناوری و اعتماد شکل گرفته است. زبان بصری پروژه تلاش می‌کند پیچیدگی خدمات مالی دیجیتال را به تجربه‌ای قابل فهم و منسجم تبدیل کند.",
-
-        cover: "images/004.webp",
-
-        tools: ["Figma"],
-
-        services: [
-            "Digital Advertising",
-            "Digital Visual Design",
-            "Campaign Concept",
-            "Art Direction"
-        ]
-    },
-
-    /* =====================================================
        05 — NOIR
        ===================================================== */
 
@@ -377,38 +345,6 @@ const PROJECTS = [
             "Art Direction",
             "Product Visual Design",
             "Photo Compositing"
-        ]
-    },
-
-    /* =====================================================
-       15 — ARCEN
-       ===================================================== */
-
-    {
-        id: "arcen",
-        title: "ARCEN",
-        category: "branding",
-        categoryLabel: "هویت بصری",
-        type: "concept",
-        typeLabel: "پروژه مفهومی",
-        year: "2026",
-        featured: false,
-
-        shortDescription:
-            "طراحی نشانه مینیمال و هندسی با تمرکز بر تناسبات، فضای منفی و ماندگاری فرم.",
-
-        description:
-            "ARCEN یک پروژه مفهومی در زمینه طراحی هویت بصری است. نشانه با رویکردی هندسی و مینیمال توسعه یافته و تمرکز اصلی بر تناسبات فرمی، تعادل بصری و استفاده هدفمند از فضای منفی قرار دارد. هدف، دستیابی به نمادی ساده، متمایز و قابل تشخیص در اندازه‌ها و کاربردهای مختلف است.",
-
-        cover: "images/015.webp",
-
-        tools: ["Illustrator"],
-
-        services: [
-            "Logo Design",
-            "Brand Identity",
-            "Geometric Design",
-            "Visual Identity Development"
         ]
     },
 
