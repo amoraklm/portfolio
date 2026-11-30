@@ -746,3 +746,5 @@ const PROJECTS = [
 }
 
 ];
+PROJECTS.reverse();
+PROJECTS.reverse();
