@@ -637,31 +637,6 @@ const PROJECTS = [
 },
 
 {
-  id: "lamborghini-revuelto",
-  title: "LAMBORGHINI REVUELTO — BEYOND THE LIMIT",
-  category: "advertising",
-  categoryLabel: "تبلیغات خودرو و محصولات لوکس",
-  type: "concept",
-  typeLabel: "کمپین تبلیغاتی مفهومی",
-  year: "2026",
-  featured: true,
-  cover: "images/022.webp",
-  description:
-    "یک ایده تبلیغاتی خودرو درجه یک برای لامبورگینی رووئلتو، که حول ایده «فراتر از محدودیت» ساخته شده است. ترکیبی از کارگردانی هنری سینمایی خودرو، نورپردازی معماری چشمگیر، تجسم پیچیده محصول و تایپوگرافی سرمقاله‌ای اصلاح‌شده برای انتقال عملکرد فوق‌العاده، مهندسی دقیق و تجمل ایتالیایی.",
-  tools: ["AI-assisted", "Adobe Photoshop", "Adobe Illustrator"],
-  services: [
-    "Creative Direction",
-    "Automotive Art Direction",
-    "Luxury Product Advertising",
-    "Key Visual Design",
-    "Cinematic Composition",
-    "Lighting & Color Grading",
-    "Typography & Layout Design",
-    "Advertising Campaign Concept"
-  ]
-},
-
-{
   id: "digikala-black-friday",
   title: "دیجی‌کالا - بلک فرایدی",
   category: "advertising",
@@ -684,33 +659,6 @@ const PROJECTS = [
     "Persian Typography",
     "Social Media Advertising",
     "Campaign Concept Development"
-  ]
-},
-
-{
-  id: "nova-finance",
-  title: "NOVA FINANCE — CLARITY IN EVERY TRANSACTION",
-  category: "ui-ux",
-  categoryLabel: "طراحی رابط و تجربه کاربری",
-  type: "concept",
-  typeLabel: "مفهوم طراحی محصول دیجیتال",
-  year: "2026",
-  featured: true,
-  cover: "images/024.webp",
-  description:
-    "یک اپلیکیشن موبایل فین‌تک ممتاز با تمرکز بر ساده‌سازی مدیریت مالی شخصی. دارای رابط کاربری بهبود یافته با حالت تاریک، داشبورد مالی بصری، تجزیه و تحلیل تعاملی هزینه‌ها و یک سیستم بصری منسجم که برای شفاف، قابل دسترس و کاربردی کردن اطلاعات مالی طراحی شده است.",
-  tools: ["AI-assisted", "Figma"],
-  services: [
-    "Product Design",
-    "UI/UX Design",
-    "Mobile App Design",
-    "Dashboard Design",
-    "Financial Data Visualization",
-    "Information Architecture",
-    "Design System",
-    "Interaction Design",
-    "Visual Hierarchy",
-    "High-Fidelity Prototyping"
   ]
 },
 
